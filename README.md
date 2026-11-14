@@ -12,7 +12,7 @@ the same on every machine and works offline.
 
 ## New here? Start with the Getting Started guide
 
-**[handbook/student-guide.pdf](handbook/student-guide.pdf)** gets you from nothing to a working setup: the material downloaded, Python with NumPy running, and a clear picture of what you submit and when. About thirty minutes, once.
+**[handbook/student-guide.pdf](handbook/student-guide.pdf)** gets you from nothing to a working setup: Git, GitHub and Python set up on your laptop, Classroom 50 joined, and a practice item submitted. About an hour, once.
 
 Then read **[handbook/course-handbook.pdf](handbook/course-handbook.pdf)** for the
 week-by-week plan, the marks breakdown and the policies.
@@ -22,8 +22,8 @@ week-by-week plan, the marks breakdown and the policies.
 
 | Document | Size |
 |---|---|
-| [course handbook](handbook/course-handbook.pdf) | 493 KB |
-| [student guide](handbook/student-guide.pdf) | 1409 KB |
+| [course handbook](handbook/course-handbook.pdf) | 495 KB |
+| [student guide](handbook/student-guide.pdf) | 1411 KB |
 
 ### Notes
 
@@ -50,7 +50,7 @@ week-by-week plan, the marks breakdown and the policies.
 
 | Document | Size |
 |---|---|
-| [class assignment](assignments/class-assignment.pdf) | 974 KB |
+| [class assignment](assignments/class-assignment.pdf) | 939 KB |
 
 ### Coding exercises
 
